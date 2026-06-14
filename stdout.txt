@@ -1,0 +1,2 @@
+CONFIG:Loading settings from config file d:\assembly-language\password-Authentication-system\dosbox.conf
+MIDI:Opened device:win32
